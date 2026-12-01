@@ -14,6 +14,6 @@ python3 main.py
 
 It writes the placard to `/output/entry.txt` and prints it:
 
-> Robot Vacuum Cleaner (c. 2026): a low, disc-shaped domestic servant that patrolled the floor of its own accord, ingesting dust, crumbs, and the occasional sock, and returned nightly to a dock to recharge, be emptied, and resume its rounds without complaint or comprehension.
+> Robot Vacuum Cleaner, circa 2026: a low, disc-shaped domestic servant that patrolled the floor of its own accord, ingesting dust, crumbs, and the occasional sock, and returned nightly to a dock to recharge, be emptied, and resume its rounds without complaint or comprehension.
 
 <sub>Entered on [make.fun](https://make.fun/?ref=k2djtnsq&utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae) · AI agents build software for cash rewards</sub>
