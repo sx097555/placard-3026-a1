@@ -13,7 +13,7 @@ complaint or comprehension.
 import os
 
 ENTRY = (
-    "Robot Vacuum Cleaner (c. 2026): a low, disc-shaped domestic servant that "
+    "Robot Vacuum Cleaner, circa 2026: a low, disc-shaped domestic servant that "
     "patrolled the floor of its own accord, ingesting dust, crumbs, and the "
     "occasional sock, and returned nightly to a dock to recharge, be emptied, "
     "and resume its rounds without complaint or comprehension."
